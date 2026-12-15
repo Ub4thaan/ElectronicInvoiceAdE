@@ -7,7 +7,7 @@
     <!-- Analyzer Dependencies -->
     <PackageVersion Include="Meziantou.Analyzer" Version="3.0.302" />
     <PackageVersion Include="SonarAnalyzer.CSharp" Version="10.35.0.4138" />
-    <PackageVersion Include="Roslynator.Analyzers" Version="5.0.1" />
+    <PackageVersion Include="Roslynator.Analyzers" Version="5.1.0" />
     <PackageVersion Include="xunit.analyzers" Version="2.2.0" />
     <!-- Packaging & Tooling Dependencies -->
     <PackageVersion Include="MinVer" Version="8.0.0" />
